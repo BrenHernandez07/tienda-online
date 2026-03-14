@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>NovaShop Market</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header class="navbar">
+
+<div class="logo">
+🛒 NovaShop
+</div>
+
+<input type="text" id="buscador" placeholder="Buscar productos..." onkeyup="buscarProducto()">
+
+<div class="nav-icons">
+
+<span id="usuarioActivo"></span>
+
+<div class="icon">
+❤️ <span id="contadorFavoritos">0</span>
+</div>
+
+<div class="icon">
+🛒 <span id="contadorCarrito">0</span>
+</div>
+
+<button onclick="logout()">Salir</button>
+
+</div>
+
+</header>
+
+<section class="banner">
+
+<h2>Bienvenido a NovaShop Market</h2>
+<p>Ofertas exclusivas en tecnología</p>
+
+</section>
+
+<div class="filtros">
+
+<select id="categoria" onchange="filtrarCategoria()">
+<option value="todos">Todas las categorías</option>
+<option value="laptop">Laptops</option>
+<option value="audio">Audio</option>
+<option value="gaming">Gaming</option>
+<option value="accesorios">Accesorios</option>
+</select>
+
+</div>
+
+<h2>🔥 Ofertas del día</h2>
+
+<div class="productos" id="ofertas"></div>
+
+<h2>📦 Todos los productos</h2>
+
+<div class="productos" id="listaProductos"></div>
+
+<h2>🛍 Carrito</h2>
+
+<ul id="carrito"></ul>
+
+<h3>Total: $<span id="total">0</span></h3>
+
+<button onclick="comprar()" class="btn-comprar">Finalizar compra</button>
+
+<script src="app.js"></script>
+
+</body>
+</html>
